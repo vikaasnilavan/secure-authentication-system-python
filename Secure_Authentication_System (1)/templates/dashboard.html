@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block body %}<h2>Welcome, {{ username }}!</h2>
+<p>You have accessed a protected dashboard.</p><p>JWT API: <code>POST /api/token</code> then use the returned bearer token with <code>GET /api/profile</code>.</p>
+<a class="button" href="{{ url_for('logout') }}">Log out</a>{% endblock %}
